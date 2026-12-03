@@ -4,7 +4,7 @@
 ## Notes: Promoting and demoting for GuildKeeper: the Promote and Demote Members pages (one press per person), the rules and standings. Needs GuildKeeper; takes a setup string from your guild lead.
 ## Author: Blades of Law
 ## Version: @project-version@
-## X-Curse-Project-ID: REPLACE_WITH_CURSEFORGE_PROJECT_ID
+## X-Curse-Project-ID: 1849465
 ## Dependencies: GuildKeeper
 ## X-GuildKeeper-Core: 1
 ## IconTexture: Interface\Icons\INV_Misc_Horn_01
